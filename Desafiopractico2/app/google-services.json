@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "567771836302",
+    "project_id": "basedesafio2",
+    "storage_bucket": "basedesafio2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567771836302:android:792dd161c0f0ed7a557edf",
+        "android_client_info": {
+          "package_name": "com.example.desafiopractico2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjDsX20Uu7bKiBCotYj4m1eLX2jYNax64"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
